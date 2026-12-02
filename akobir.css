@@ -583,7 +583,10 @@ body {
 }
 
 /* Белая карточка снизу */
+
+
 .location-card {
+    
     position: absolute;
     left: 100px;
     right: 100px;
@@ -634,4 +637,53 @@ body {
     border-radius: 28px;
     font-size: 15px;
     font-weight: 500;
+}
+/* +++++++++++++++++++++++++++++++++ */
+/* Футер */
+.footer {
+     max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 40px 80px 40px;
+    margin-top: 130px;
+    padding: 0 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-about {
+    width: 28%;
+    padding-top: 52px; /* Опускаем текст на уровень пунктов меню */
+}
+
+.footer-desc {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #555555;
+    margin-bottom: 32px;
+}
+
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.social-icon {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.footer-heading {
+    font-size: 24px;
+    font-weight: 500;
+    color: #222222;
+    margin-bottom: 26px;
+}
+
+.footer-link {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 18px;
 }
