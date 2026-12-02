@@ -498,8 +498,10 @@ body {
 /* Боковые стрелки слайдера */
 .slider-arrow {
     position: absolute;
+   
+   
     top: 50%;
-    transform: translateY(-50%);
+   
     width: 44px;
     height: 44px;
     background-color: #ffffff;
@@ -512,13 +514,19 @@ body {
 }
 
 .arrow-left {
-    left: -22px;
+  
+    left: 20px;
     color: #cde8dc;
+    width: 60px;
+    height: 60px;
+   
 }
 
 .arrow-right {
-    right: -22px;
+    right: 20px;
     color: #24ab70;
+    width: 60px;
+    height: 60px;
 }
 /* +++++++++++++++++++++++++++++++ */
 /* Секция локации (Location of our Hotelos) */
@@ -577,9 +585,9 @@ body {
 /* Белая карточка снизу */
 .location-card {
     position: absolute;
-    left: 48px;
-    right: 48px;
-    bottom: 36px;
+    left: 100px;
+    right: 100px;
+    bottom: 110px;
     background-color: #ffffff;
     border-radius: 20px;
     padding: 46px 52px;
